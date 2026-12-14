@@ -1,0 +1,52 @@
+[
+  {
+    "rule_id": "RULE-001",
+    "chem1_id": "CHM-01",
+    "chem2_id": "CHM-02",
+    "severity": 5,
+    "probability": 5,
+    "reaction_type": "Pelepasan Gas Klorin (Cl2) Beracun",
+    "warning_text": "BAHAYA FATAL! Pencampuran HCl dan NaOCl menghasilkan gas klorin beracun yang dapat merusak paru-paru secara instan.",
+    "emergency_sop": "DILARANG MENCAMPUR! Evakuasi ruangan segera, nyalakan exhaust fan maksimal, dan hubungi K3 Kampus."
+  },
+  {
+    "rule_id": "RULE-002",
+    "chem1_id": "CHM-03",
+    "chem2_id": "CHM-04",
+    "severity": 5,
+    "probability": 4,
+    "reaction_type": "Reaksi Eksotermik & Ledakan",
+    "warning_text": "BAHAYA LEDAKAN! Asam Nitrat pekat bereaksi hebat dengan Etanol menghasilkan uap mudah meledak dan percikan api.",
+    "emergency_sop": "Pisahkan penyimpanan. Jika sudah tercampur di wadah terbuka, mundur minimal 10 meter dan aktifkan alarm kebakaran."
+  },
+  {
+    "rule_id": "RULE-003",
+    "chem1_id": "CHM-01",
+    "chem2_id": "CHM-04",
+    "severity": 4,
+    "probability": 3,
+    "reaction_type": "Pembentukan Aqua Regia (Uap Nitrosil Klorida)",
+    "warning_text": "WASPADA TINGGI! Kombinasi HCl dan HNO3 membentuk Aqua Regia yang sangat korosif dan melepaskan gas beracun.",
+    "emergency_sop": "Wajib dikerjakan di dalam Fume Hood (Lemari Asam) dengan ventilasi penuh."
+  },
+  {
+    "rule_id": "RULE-004",
+    "chem1_id": "CHM-01",
+    "chem2_id": "CHM-05",
+    "severity": 2,
+    "probability": 2,
+    "reaction_type": "Pengenceran Eksotermik Ringan",
+    "warning_text": "AMAN DENGAN PROSEDUR: Selalu tuangkan asam ke dalam air secara perlahan, jangan sebaliknya.",
+    "emergency_sop": "Gunakan gelas ukur tahan panas dan aduk perlahan."
+  },
+  {
+    "rule_id": "RULE-005",
+    "chem1_id": "CHM-03",
+    "chem2_id": "CHM-05",
+    "severity": 1,
+    "probability": 1,
+    "reaction_type": "Pencampuran Larutan Stabil",
+    "warning_text": "AMAN: Etanol larut sempurna dalam air tanpa reaksi berbahaya.",
+    "emergency_sop": "Jauhkan larutan dari nyala api terbuka (pembakar bunsen)."
+  }
+]

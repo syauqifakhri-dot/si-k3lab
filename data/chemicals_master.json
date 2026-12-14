@@ -1,0 +1,42 @@
+[
+  {
+    "chem_id": "CHM-01",
+    "name": "Asam Klorida (HCl)",
+    "formula": "HCl",
+    "hazard_class": "Korosif & Iritan Pernapasan",
+    "default_apd": ["Jas Lab Tahan Asam", "Kacamata Google (Splash)", "Sarung Tangan Nitril", "Masker Respirator Uap Asam"],
+    "first_aid": "Bilas area terpapar dengan air mengalir minimal 15 menit. Jika terhirup, segera bawa ke udara segar dan hubungi medis."
+  },
+  {
+    "chem_id": "CHM-02",
+    "name": "Natrium Hipoklorit / Pemutih (NaOCl)",
+    "formula": "NaOCl",
+    "hazard_class": "Oksidator & Korosif",
+    "default_apd": ["Jas Lab", "Sarung Tangan Karet", "Pelindung Mata"],
+    "first_aid": "Lepaskan pakaian terkontaminasi, cuci kulit dengan air sabun dan air mengalir."
+  },
+  {
+    "chem_id": "CHM-03",
+    "name": "Etanol / Alkohol 96% (C2H5OH)",
+    "formula": "C2H5OH",
+    "hazard_class": "Mudah Terbakar (Flammable)",
+    "default_apd": ["Jas Lab Katun (Anti-Statis)", "Sarung Tangan Nitril", "Kacamata Safety"],
+    "first_aid": "Jauhkan dari sumber api. Jika terkena mata, bilas dengan eyewash selama 15 menit."
+  },
+  {
+    "chem_id": "CHM-04",
+    "name": "Asam Nitrat Pekat (HNO3)",
+    "formula": "HNO3",
+    "hazard_class": "Oksidator Kuat & Sangat Korosif",
+    "default_apd": ["Jas Lab Tahan Kimia", "Face Shield Penuh", "Sarung Tangan Neoprene", "Lemari Asam (Fume Hood)"],
+    "first_aid": "Segera gunakan emergency shower selama 20 menit. Jangan mengoleskan salep tanpa instruksi dokter."
+  },
+  {
+    "chem_id": "CHM-05",
+    "name": "Akuades / Air Suling (H2O)",
+    "formula": "H2O",
+    "hazard_class": "Aman / Pelarut Netral",
+    "default_apd": ["Jas Lab Standar", "Sepatu Tertutup"],
+    "first_aid": "Tidak berbahaya pada kondisi normal. Bersihkan tumpahan agar lantai tidak licin."
+  }
+]
